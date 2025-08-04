@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jyotirmaya Patra - SAP ABAP Developer Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      font-family: 'Inter', sans-serif;
+      background: #f0f4f8;
+      color: #333;
+      line-height: 1.6;
+    }
+    header {
+      background: linear-gradient(90deg, #003366, #0055a5);
+      color: white;
+      padding: 3rem 1rem;
+      text-align: center;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    }
+    header h1 {
+      font-size: 2.5rem;
+      margin-bottom: 0.5rem;
+    }
+    header p {
+      font-size: 1.2rem;
+      opacity: 0.9;
+    }
+    section {
+      padding: 3rem 1.5rem;
+      max-width: 1000px;
+      margin: auto;
+    }
+    h2 {
+      color: #003366;
+      margin-bottom: 1rem;
+      border-left: 5px solid #0055a5;
+      padding-left: 0.75rem;
+      font-size: 1.75rem;
+    }
+    ul {
+      list-style: none;
+      padding-left: 1rem;
+    }
+    ul li::before {
+      content: "\2022";
+      color: #0055a5;
+      font-weight: bold;
+      display: inline-block; 
+      width: 1em;
+      margin-left: -1em;
+    }
+    .project {
+      background: white;
+      padding: 1.5rem;
+      margin: 1.5rem 0;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+      transition: transform 0.2s ease;
+    }
+    .project:hover {
+      transform: translateY(-3px);
+    }
+    a {
+      color: #0055a5;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    footer {
+      text-align: center;
+      padding: 2rem;
+      background: #003366;
+      color: white;
+      margin-top: 3rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Jyotirmaya Patra</h1>
+    <p>SAP ABAP Developer | ALV Reports | Smartforms | Enhancements</p>
+  </header>
+
+  <section>
+    <h2>About Me</h2>
+    <p>I am a SAP ABAP Developer with over 3 years of experience, currently working on the Tata Steel Project. I have a strong foundation in classical reports, smartforms, proxy integrations, and debugging. I'm passionate about modern ABAP coding practices and always looking to expand my skillset by taking on real-world business challenges.</p>
+  </section>
+
+  <section>
+    <h2>Technical Skills</h2>
+    <ul>
+      <li>Classical/Interactive/ALV Reports</li>
+      <li>Smartforms, Adobe Forms</li>
+      <li>Enhancements: User Exits, BAdIs, Implicit/Explicit Enhancements</li>
+      <li>Data Dictionary: Tables, Views, Domains, Search Helps</li>
+      <li>Debugging and Performance Tuning</li>
+      <li>IDoc, RFC, Proxy Integration</li>
+      <li>Modern ABAP: Inline Declarations, Open SQL, Expressions</li>
+      <li>SAP GUI, Eclipse ADT, SE80, SE11, SE38, SE37, SE24</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Projects</h2>
+
+    <div class="project">
+      <h3>Custom ALV Report for Pallet Management</h3>
+      <p>Developed a tabbed ALV report using containers (TAB_MESA_FC1, FC2, FC3) to display split pallet data dynamically across multiple screens. Optimized container and ALV refresh logic for better UX and performance.</p>
+    </div>
+
+    <div class="project">
+      <h3>Translation Logic for Characteristics</h3>
+      <p>Built a custom translation mechanism using a Z-table to store characteristic names, values, and their translations. Implemented proxy logic to send translated values to the CTL 10 line, ensuring multilingual communication.</p>
+    </div>
+
+    <div class="project">
+      <h3>ZD00 to ZT00 Output Type Conversion</h3>
+      <p>Replaced outdated output type ZD00 with ZT00 in smartform configuration. Analyzed output control settings and corrected dispatch logic using debugging and enhancement techniques to ensure form triggers correctly.</p>
+    </div>
+
+  </section>
+
+  <section>
+    <h2>Contact</h2>
+    <p>Email: <a href="mailto:jyotirmaya.patra@example.com">jyotirmaya.patra@example.com</a><br>
+    LinkedIn: <a href="https://www.linkedin.com/in/jyotirmaya-patra" target="_blank">linkedin.com/in/jyotirmaya-patra</a><br>
+    GitHub: <a href="https://github.com/jyotirmaya-patra" target="_blank">github.com/jyotirmaya-patra</a></p>
+  </section>
+
+  <footer>
+    &copy; Jyotirmaya Patra - SAP ABAP Developer Portfolio
+  </footer>
+</body>
+</html>
